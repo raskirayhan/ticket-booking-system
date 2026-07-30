@@ -35,7 +35,7 @@ CREATE TABLE matches (
   
   );
 
---Bookings table
+
 CREATE TABLE bookings (
   booking_id SERIAL PRIMARY KEY,
   user_id INT NOT NULL
@@ -94,13 +94,13 @@ VALUES
 --Query1
 select match_id,fixture,base_ticket_price from matches 
 where tournament_category = 'Champions League' 
-  and match_status = 'Available'
+  and match_status = 'Available';
 
   --Query2
 SELECT user_id,full_name,email
 FROM users 
 WHERE full_name LIKE 'Tanvir%'
-OR full_name ILIKE '%Haque%'
+OR full_name ILIKE '%Haque%';
 
 --Query3
 SELECT
